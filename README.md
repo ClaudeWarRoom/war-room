@@ -1,4 +1,4 @@
-# AGIF Trading Agents
+# Claude Trading Agents
 
 Multi-agent trading system for Solana using Jupiter DEX aggregator.
 
@@ -87,4 +87,5 @@ Market cap is monitored every 30 seconds via Helius API.
 - Jupiter DEX integration for swaps
 - Solana Web3.js for blockchain interaction
 - TypeScript for type safety
+
 - Configurable trading intervals and cooldowns
